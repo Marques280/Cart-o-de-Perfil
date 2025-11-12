@@ -1,0 +1,144 @@
+/* Reset e estilos gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Cabeçalho - Correção para a foto */
+.cabecalho {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    text-align: center;
+    padding: 25px 20px 20px;
+    position: relative;
+}
+
+.foto-de-perfil {
+    width: 100px; /* Tamanho reduzido */
+    height: 100px; /* Tamanho reduzido */
+    border-radius: 50%;
+    border: 3px solid white;
+    margin: 0 auto 15px; /* Centralizada horizontalmente */
+    display: block; /* Garante o alinhamento central */
+    object-fit: cover; /* Mantém a proporção da imagem */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#nome-principal {
+    font-size: 1.6em;
+    margin-bottom: 5px;
+    color: #ecf0f1;
+}
+
+.profissao {
+    font-size: 1em;
+    opacity: 0.9;
+    color: #bdc3c7;
+}
+
+/* Conteúdo Principal */
+.conteudo-principal {
+    padding: 25px;
+}
+
+.titulo-secao {
+    color: #2c3e50;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+.sobre, .habilidades, .contato {
+    margin-bottom: 25px;
+}
+
+.sobre p {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Lista de Habilidades */
+.lista-habilidades {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.habilidade {
+    background: #3498db;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    transition: transform 0.3s ease;
+}
+
+.habilidade:hover {
+    transform: translateY(-2px);
+    background: #2980b9;
+}
+
+/* Lista de Contato */
+.lista-contato {
+    list-style: none;
+}
+
+.lista-contato li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ecf0f1;
+    color: #555;
+}
+
+.lista-contato li:last-child {
+    border-bottom: none;
+}
+
+/* Rodapé */
+.rodape {
+    background: #34495e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        margin: 10px;
+    }
+    
+    .cabecalho {
+        padding: 20px 15px 15px;
+    }
+    
+    .foto-de-perfil {
+        width: 90px; /* Um pouco menor em dispositivos móveis */
+        height: 90px;
+    }
+    
+    #nome-principal {
+        font-size: 1.4em;
+    }
+}
